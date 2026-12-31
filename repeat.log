@@ -1,0 +1,16 @@
+Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2) 4.6 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1
+Input 0 base/off 77 77 enabled by side [17, 17, 17, 17]
+Input 1 base/off 77 77 enabled by side [17, 17, 17, 17]
+Input 4 base/off 77 77 enabled by side [17, 17, 17, 17]
+Input 5 base/off 77 77 enabled by side [77, 77, 77, 77]
+Input 6 base/off 77 77 enabled by side [77, 77, 77, 77]
+Input 255 base/off 77 77 enabled by side [77, 77, 77, 77]
+first base median/p95 us 225.87 268.04 paired median vs off 1.41
+first off median/p95 us 224.55 258.52 paired median vs off 0.0
+first on median/p95 us 225.14 260.63 paired median vs off 0.91
+fourth base median/p95 us 225.92 259.35 paired median vs off 1.13
+fourth off median/p95 us 224.83 253.02 paired median vs off 0.0
+fourth on median/p95 us 225.42 265.1 paired median vs off 0.46
+skip base median/p95 us 225.98 263.14 paired median vs off 0.93
+skip off median/p95 us 224.84 263.76 paired median vs off 0.0
+skip on median/p95 us 193.04 225.2 paired median vs off -32.03
